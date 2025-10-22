@@ -65,4 +65,5 @@ footer {
 
 main {
   display: flex;
+  width: 100%;
 }
